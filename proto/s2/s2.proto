@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package surname;
+option go_package = "gen/s2;s2pb";
+
+service SurnameService {
+    rpc GetSurnme(GetSurnmeRequest) returns (GetSurnmeResponse) {}
+}
+
+message GetSurnmeRequest {
+    string name = 1;
+}
+
+message GetSurnmeResponse {
+    string surname = 1;
+}

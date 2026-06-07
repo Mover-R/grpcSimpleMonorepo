@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package age;
+option go_package = "gen/s3;s3pb";
+
+service AgeService {
+    rpc GetAge(GetAgeRequest) returns (GetAgeResponse) {}
+}
+
+message GetAgeRequest {
+    string name = 1;
+}
+
+message GetAgeResponse {
+    int32 age = 1;
+}

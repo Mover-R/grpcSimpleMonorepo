@@ -1,0 +1,3 @@
+grpc_config:
+  host: ""
+  port: 50053

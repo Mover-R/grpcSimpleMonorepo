@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package info;
+option go_package = "gen/s1;s1pb";
+
+service InfoService {
+    rpc GetInfo(GetInfoRequest) returns (GetInfoResponse) {}
+}
+
+message GetInfoRequest {
+    string name = 1;
+}
+
+message GetInfoResponse {
+    string name = 1;
+    string surname = 2;
+    int32 age = 3;
+}
